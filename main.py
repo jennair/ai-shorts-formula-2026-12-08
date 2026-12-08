@@ -4,6 +4,7 @@
 Writes a compact formula (at most 280 characters) that locks hook, caption
 and retention for AI-made short videos. Pure standard library, no network,
 deterministic output.
+Output: 265 characters, under the 280-character cap.
 """
 
 import os
